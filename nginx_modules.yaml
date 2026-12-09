@@ -10,8 +10,8 @@ dymanic_modules:
     # subdirectory inside archive for --add-dynamic-module directory
     src_subdir: "naxsi_src"
     # could be a directory
-    config: "naxsi_rules/naxsi_core.rules"
-    config_dest: "/etc/nginx/naxsi_rules/naxsi_core.rules"
+    config: "naxsi_rules"
+    config_dest: "/etc/nginx/naxsi_rules"
   - name: ngx_http_geoip2_module
     url: "https://github.com/leev/ngx_http_geoip2_module/archive/refs/tags/$version.tar.gz"
     version_use_github_latest_tag: true
